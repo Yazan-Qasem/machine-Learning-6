@@ -113,7 +113,7 @@ This repository presents a complete end-to-end **Unsupervised Learning** workflo
    pip install numpy pandas matplotlib seaborn scikit-learn
    ```
 3. **Run the Notebook:**
-   Open `notebooks/kmeans-customer-segmentation.ipynb` in Jupyter Notebook or Kaggle and execute all cells sequentially.
+   Open `notebooks/unsuperised-yazan-qasem.ipynb` in Jupyter Notebook or Kaggle and execute all cells sequentially.
 
 ---
 
